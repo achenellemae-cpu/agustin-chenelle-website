@@ -1,0 +1,68 @@
+.item {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  position: relative;
+  transition: all 0.3s;
+}
+
+.item:hover {
+  border-color: var(--accent-2);
+  transform: translateX(10px);
+}
+
+.item::before {
+  content: '';
+  position: absolute;
+  left: -1px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--accent-2);
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.item:hover::before {
+  opacity: 1;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  background: var(--accent-2);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.year {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--accent-2);
+  color: var(--bg-primary);
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.institution {
+  color: var(--accent-2);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
